@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import RootClient from "@/components/layout/RootClient";
+import ReactQueryProvider from "@/features/reactQueryProvider/ReactQueryProvider";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -29,7 +29,7 @@ export default function RootLayout({
         <meta name="viewport" content="width=device-width, initial-scale=1" />
       </head>
       <body className={`antialiased min-h-screen font-mono`}>
-        <RootClient>{children}</RootClient>
+        <ReactQueryProvider>{children}</ReactQueryProvider>
       </body>
     </html>
   );

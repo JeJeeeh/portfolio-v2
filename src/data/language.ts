@@ -12,4 +12,8 @@ export const languageData: LanguageData[] = [
     language: "English",
     proficiency: "Professional proficiency",
   },
+  {
+    language: "Dutch",
+    proficiency: "Basic level",
+  },
 ];
